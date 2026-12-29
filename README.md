@@ -1,25 +1,39 @@
 # ModelX
 
-50 AI Models across 11 categories:
+A catalog of major AI models across 17 categories, with filters for status, access, release year, and company.
 
-🧠 LLMs — GPT-4o, Claude, Gemini, Llama, Mistral, DeepSeek, Grok, Phi-3, Gemma
+🧠 LLMs — GPT-6.3 Astra, Claude Opus 5.6 / Sonnet 5.6 / Fable 5.2, Grok 4.7, Muse Wonder, DeepSeek V4.1 Flash, Kimi K3.1 Pro, GLM-5.3, Qwen4, Mistral 5 Flash, Amazon Ergo, Gemma 4, plus legacy GPT-4o, Claude 3.5 Sonnet, Llama 3.1, and others
 
-👁️ Computer Vision — GPT-4V, CLIP, SAM 2, YOLO v10, Amazon Rekognition
+👁️ Computer Vision — SAM 3, YOLO26, RF-DETR, DINOv3, CLIP, Amazon Rekognition
 
-🎵 Audio & Speech — Whisper, ElevenLabs, MusicGen, Suno
+🎙️ Speech — Eleven v4, Gemini Live Duplex 1, Cohere Transcribe 2, Whisper v3
 
-🎨 Image Generation — DALL-E 3, Stable Diffusion 3, Midjourney, Flux.1
+🎵 Music — Suno v6.1, Lyria 4
 
-🎬 Video Generation — Sora, Runway Gen-3, Kling AI, Stable Video Diffusion
+🎨 Image Generation — GPT Image 2.6, MAI-Image-2.7, Midjourney V9, Nano Banana 3, Muse Image 2, FLUX 3.1
 
-💻 Code AI — GitHub Copilot, Cursor, AlphaCode 2, Devin, Claude Code
+🎬 Video Generation — Kling 4.0, Gemini Omni Flash, Seedance 2.5, Wan 3.0, Runway Gen-4.5, Muse Video 2
 
-🌐 Multimodal — Gemini Ultra, LLaVA, NotebookLM
+💻 Code AI — Claude Code, Cursor, GitHub Copilot, OpenAI Codex, Google Antigravity
 
-🤖 Robotics — RT-2, Figure 02, Spot, Waymo Driver
+🌐 Multimodal — Gemini Helium, Carbon, Neon, NotebookLM
 
-🔬 Science AI — AlphaFold 3, GNoME, GraphCast, Med-PaLM 2
+🤖 AI Agents — Devin, AutoGPT
+
+🌍 World Models — Genie 4, Atlas, Cosmos 3, V-JEPA 2
+
+📱 Small / On-Device — Qwen3.5 4B, Gemma 4 E4B, Phi-4 Mini
+
+🧬 Embeddings and Reranking — Qwen3-Embedding, voyage-4, bge-m3
+
+🦾 Robotics — Gemini Robotics 2.5, GR00T N1.7, π0.7, Helix 2.5, Spot
+
+🚗 Autonomous Driving — Waymo Driver
+
+🔬 Science AI — AlphaFold 3, AlphaGenome 2, WeatherNext 3, AlphaEvolve, AlphaEarth Foundations, GNoME
 
 ⭐ Recommendations — YouTube, Spotify Discover Weekly
 
 🔍 Search — Google AI Overviews, Perplexity
+
+Open `index.html` in a browser to explore the catalog.
